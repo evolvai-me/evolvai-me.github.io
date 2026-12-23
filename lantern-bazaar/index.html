@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bazaar: a cozy night-market sort puzzle</title>
+<meta name="description" content="Sort goods, serve customers and restore your stall in a cozy night market.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --text: #2a2118; --muted: #6b5d4c; --bg: #fbf6ec; --card: #fffdf8; --rule: #e7dcc6; --link: #9a4a12; --accent: #e8a33d; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f1e9dc; --muted: #c3b49f; --bg: #17120d; --card: #211a13; --rule: #3a2f23; --link: #f2b45a; --accent: #e8a33d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.7 "Segoe UI", system-ui, -apple-system, Tahoma, "Noto Naskh Arabic", sans-serif; }
+  header.top { border-bottom: 1px solid var(--rule); }
+  header.top div, main, footer div { max-width: 780px; margin: 0 auto; padding: 0 18px; }
+  header.top div { display: flex; align-items: center; gap: 12px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+  header.top img { width: 36px; height: 36px; border-radius: 9px; }
+  header.top a.home { font-weight: 600; color: var(--text); text-decoration: none; margin-right: auto; }
+  header.top nav a { margin-left: 14px; }
+  main { padding-top: 28px; padding-bottom: 56px; }
+  h1 { font-size: 1.75em; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 1.2em; margin: 32px 0 8px; }
+  h3 { font-size: 1.02em; margin: 22px 0 4px; }
+  p, li { margin: 6px 0; }
+  a { color: var(--link); }
+  .meta { color: var(--muted); }
+  mark.todo { background: #ffe27a; color: #2a2118; padding: 0 3px; border-radius: 3px; }
+  footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9em; }
+  footer div { padding-top: 18px; padding-bottom: 28px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 6px 22px rgba(0,0,0,.18); }
+  .tag { font-size: 1.1em; color: var(--muted); margin: 0; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 0 4px; }
+  .shots img { height: 360px; width: auto; border-radius: 14px; border: 1px solid var(--rule); }
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 16px; }
+  .links a { display: block; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; text-decoration: none; color: var(--text); }
+  .links a strong { color: var(--link); display: block; }
+  [lang="ar"] { font-family: "Noto Naskh Arabic", Tahoma, sans-serif; }
+</style>
+</head>
+<body>
+<header class="top"><div>
+  <img src="icon.png" alt=""><a class="home" href="">Lantern Bazaar</a>
+  <nav><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
+</div></header>
+<main>
+<section class="hero">
+  <img src="icon.png" alt="Lantern Bazaar app icon">
+  <div>
+    <h1>Lantern Bazaar</h1>
+    <p class="tag">A cozy night-market sort puzzle.</p>
+    <p class="tag" lang="ar" dir="rtl">بازار الفوانيس: لغز ترتيب في سوق ليلي دافئ.</p>
+  </div>
+</section>
+
+<p>When the sun goes down, your dusty little stall opens for business. Customers arrive with orders for saffron, rose tea, dates, brass lanterns and more. Sort the jumbled goods between your baskets, hand each customer what they asked for, and earn coins to bring your stall back to life.</p>
+<p>A new shared puzzle opens every evening, festivals change the market each month, and the whole game plays in English or Arabic.</p>
+<p class="meta">Coming soon to Google Play and the App Store.</p>
+
+<div class="shots">
+  <img src="shots/01-sort.jpg" alt="Sorting goods between baskets" loading="lazy">
+  <img src="shots/02-lanterns.jpg" alt="Lanterns in the night market" loading="lazy">
+  <img src="shots/03-restore.jpg" alt="Restoring the stall" loading="lazy">
+  <img src="shots/04-daily.jpg" alt="The daily puzzle" loading="lazy">
+</div>
+
+<div class="links">
+  <a href="support/"><strong>Support</strong>Help with purchases, progress and subscriptions</a>
+  <a href="privacy/"><strong>Privacy policy</strong>What the game uses and your choices</a>
+  <a href="terms/"><strong>Terms of use</strong>Purchases, Lantern Club and the rules</a>
+</div>
+<p class="meta">Contact: <mark class="todo">[CONTACT EMAIL]</mark></p>
+
+</main>
+<footer><div>Lantern Bazaar · <a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> · <a href="support/">Support</a> · <a href="../">More games</a></div></footer>
+</body>
+</html>
